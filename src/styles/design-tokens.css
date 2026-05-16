@@ -1,0 +1,35 @@
+/* Semantic tokens — refined for depth, hierarchy, and cinematic black surfaces */
+
+:root {
+  color-scheme: dark;
+  --canvas: #000000;
+  --canvas-muted: #080808;
+  --surface: rgba(18, 18, 18, 0.65);
+  --surface-strong: rgba(24, 24, 24, 0.88);
+  --border: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.12);
+  --ring: rgba(129, 140, 248, 0.35);
+  --text: #ffffff;
+  --text-muted: #a1a1aa;
+  --text-subtle: #71717a;
+  --accent: #818cf8;
+  --accent-strong: #6366f1;
+  --accent-glow: rgba(99, 102, 241, 0.25);
+  --accent-violet: #8b5cf6;
+  --accent-cyan: #22d3ee;
+  --success: #10b981;
+  --danger: #f43f5e;
+  --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-float:
+    0 0 0 1px rgba(255, 255, 255, 0.03) inset,
+    0 2px 4px rgba(0, 0, 0, 0.4),
+    0 12px 32px rgba(0, 0, 0, 0.6);
+  --shadow-float-hover:
+    0 0 0 1px rgba(255, 255, 255, 0.06) inset,
+    0 4px 8px rgba(0, 0, 0, 0.45),
+    0 24px 48px rgba(0, 0, 0, 0.7);
+  --shadow-chrome:
+    0 0 0 1px rgba(255, 255, 255, 0.05),
+    0 0 0 1px rgba(0, 0, 0, 0.2),
+    0 32px 64px rgba(0, 0, 0, 0.8);
+}
