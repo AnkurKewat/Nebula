@@ -81,7 +81,7 @@ export const PromptInput = forwardRef<HTMLTextAreaElement, PromptInputProps>(
               className="h-8 min-w-[70px] px-3 text-[12px]"
               isLoading={isSubmitting}
               disabled={submitDisabled}
-              onClick={onSubmit}
+              onClick={() => onSubmit?.()}
             >
               {submitLabel}
             </Button>

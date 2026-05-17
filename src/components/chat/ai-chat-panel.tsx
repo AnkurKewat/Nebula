@@ -62,8 +62,8 @@ export function AIChatPanel({
 
   const submitMessage = onSend ?? (async () => { });
 
-  const handleSend = async (textOverride?: string) => {
-    const text = textOverride || draft.trim();
+  const handleSend = async (textOverride?: string | any) => {
+    const text = typeof textOverride === "string" ? textOverride : draft.trim();
 
     if (!text) return;
 
