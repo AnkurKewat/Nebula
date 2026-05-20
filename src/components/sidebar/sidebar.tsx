@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { MessageSquare, Plus, Trash2 } from "lucide-react";
 import type { ReactNode } from "react";
+import type { NavItem } from "@/types/navigation";
 
 import { useHash } from "@/hooks/use-hash";
 import {

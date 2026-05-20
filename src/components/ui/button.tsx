@@ -6,7 +6,7 @@ import { cn } from "@/utils/cn";
 
 export type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
   variant?: "primary" | "secondary" | "ghost" | "outline";
-  size?: "sm" | "md" | "lg";
+  size?: "sm" | "md" | "lg" | "icon";
   isLoading?: boolean;
 };
 
@@ -25,6 +25,7 @@ const sizes: Record<NonNullable<ButtonProps["size"]>, string> = {
   sm: "h-9 gap-1.5 rounded-[11px] px-3.5 text-xs",
   md: "h-10 gap-2 rounded-xl px-4 text-sm",
   lg: "h-11 gap-2 rounded-xl px-5 text-sm",
+  icon: "h-10 w-10 flex items-center justify-center rounded-xl",
 };
 
 export function buttonStyles(

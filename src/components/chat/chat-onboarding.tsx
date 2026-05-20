@@ -1,16 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { 
-  Code2, 
-  Cpu, 
-  Globe, 
-  Layers, 
-  Zap, 
-  Search,
-  MessageSquarePlus,
-  ArrowRight
-} from "lucide-react";
 
 import { cn } from "@/utils/cn";
 
@@ -64,7 +54,7 @@ export function ChatOnboarding({ onSelectPrompt, className }: ChatOnboardingProp
           { label: "Refactor code", prompt: "Help me refactor this component for better performance: " },
           { label: "UI Layout", prompt: "Design a premium glassmorphic layout using Tailwind CSS." },
           { label: "Review logic", prompt: "Analyze this logic for potential security vulnerabilities: " },
-        ].map((item, i) => (
+        ].map((item) => (
           <button
             key={item.label}
             onClick={() => onSelectPrompt(item.prompt)}

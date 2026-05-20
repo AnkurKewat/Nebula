@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 
 import { AiToolPanels } from "@/components/dashboard/ai-tool-panels";
 import { AnalyticsCards } from "@/components/dashboard/analytics-cards";

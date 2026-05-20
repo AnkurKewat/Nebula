@@ -1,14 +1,12 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { MessageSquarePlus } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
 import { oneDark } from "react-syntax-highlighter/dist/esm/styles/prism";
 
 import { ChatOnboarding } from "@/components/chat/chat-onboarding";
-import { EmptyState } from "@/components/ui/empty-state";
 import { PromptInput } from "@/components/prompt/prompt-input";
 import { GlassCard } from "@/components/ui/glass-card";
 import { EASE_PREMIUM } from "@/lib/motion";
@@ -62,7 +60,7 @@ export function AIChatPanel({
 
   const submitMessage = onSend ?? (async () => { });
 
-  const handleSend = async (textOverride?: string | any) => {
+  const handleSend = async (textOverride?: string) => {
     const text = typeof textOverride === "string" ? textOverride : draft.trim();
 
     if (!text) return;

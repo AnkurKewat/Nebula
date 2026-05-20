@@ -39,7 +39,6 @@ export const PromptInput = forwardRef<HTMLTextAreaElement, PromptInputProps>(
       submitLabel = "Run",
       isSubmitting,
       submitDisabled,
-      meta,
       textareaClassName,
       className,
       textareaProps,

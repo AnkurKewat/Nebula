@@ -6,11 +6,9 @@ import { AIChatPanel } from "@/components/chat/ai-chat-panel";
 import { useChatStream } from "@/components/chat/use-chat-stream";
 import { useChatHistory } from "@/hooks/use-chat-history";
 import { AiErrorBanner } from "@/components/ai/ai-error-banner";
-import { Button } from "@/components/ui/button";
 import type { AiErrorCode } from "@/lib/ai/types";
 import { demoChatThread } from "@/lib/chat-demo-messages";
 import type { ChatMessage } from "@/types/chat";
-import { cn } from "@/utils/cn";
 
 function newId(): string {
   if (typeof crypto !== "undefined" && "randomUUID" in crypto) {
@@ -33,7 +31,6 @@ export function ChatWorkspace({
     isLoaded,
     createConversation,
     updateConversation,
-    deleteConversation,
     selectConversation,
   } = useChatHistory();
 
@@ -44,9 +41,9 @@ export function ChatWorkspace({
     } else if (isLoaded && !currentId && conversations.length > 0) {
       selectConversation(conversations[0].id);
     }
-  }, [isLoaded, conversations.length, currentId, createConversation, selectConversation, initialMessages]);
+  }, [isLoaded, conversations, currentId, createConversation, selectConversation, initialMessages]);
 
-  const activeMessages = currentConversation?.messages || [];
+  const activeMessages = useMemo(() => currentConversation?.messages || [], [currentConversation?.messages]);
   const messagesRef = useRef(activeMessages);
   messagesRef.current = activeMessages;
 
