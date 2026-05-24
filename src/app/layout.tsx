@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 
 import { CommandPalette } from "@/components/command-palette/command-palette";
 import { CommandPaletteProvider } from "@/components/providers/command-palette-provider";
+import AiBotWidget from "@/components/ai/ai-bot-widget";
 
 import "./globals.css";
 
@@ -45,6 +46,7 @@ export default function RootLayout({
           </a>
           {children}
           <CommandPalette />
+          <AiBotWidget />
         </CommandPaletteProvider>
       </body>
     </html>
